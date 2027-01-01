@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Button &amp; Broom — Curling</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="ice" width="1280" height="720" aria-label="Button and Broom curling sheet"></canvas>
+
+  <section id="title-screen" class="overlay">
+    <div class="panel title-panel">
+      <p class="kicker">A four-end duel on fresh pebble</p>
+      <h1>Button <span>&amp;</span> Broom</h1>
+      <p class="lede">Draw to the button, bury a guard, or blast the shot stone clean out of the house.
+        You throw the red stones. The teal skip answers every one.</p>
+      <div class="how">
+        <div><strong>Aim</strong><span>Move the mouse to set the line. The dotted path shows the first part of the slide.</span></div>
+        <div><strong>Throw</strong><span>Hold the mouse (or Space) to charge weight, release to deliver. Q / E sets the curl.</span></div>
+        <div><strong>Sweep</strong><span>While your stone runs, hold the mouse and scrub in front of it — sweeping carries it farther and straightens the curl.</span></div>
+        <div><strong>Score</strong><span>Only one team scores per end: a point for every stone closer than the opponent's best. Last stone is the hammer.</span></div>
+      </div>
+      <div class="difficulty" role="group" aria-label="Difficulty">
+        <button data-diff="club">Club night</button>
+        <button data-diff="league" class="chosen">League</button>
+        <button data-diff="skip">Skip's final</button>
+      </div>
+      <button id="play" class="big">Take the ice</button>
+      <p class="fine">Keyboard: arrows aim &amp; curl · Space charge / sweep · P pause · M mute · R restart</p>
+    </div>
+  </section>
+
+  <section id="banner" class="overlay hidden">
+    <div class="panel banner-panel">
+      <h2 id="banner-title">End 1</h2>
+      <p id="banner-body"></p>
+      <button id="banner-ok" class="big">Continue</button>
+    </div>
+  </section>
+
+  <div id="toast" class="hidden" role="status"></div>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
